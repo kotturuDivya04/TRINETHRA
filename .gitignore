@@ -1,0 +1,70 @@
+# Python environment and installed packages
+__pycache__/
+*.py[cod]
+*.so
+*.dist-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Root-level installed packages
+/_yaml/
+/annotated_types/
+/anyio/
+/bcrypt/
+/certifi/
+/cffi/
+/charset_normalizer/
+/click/
+/cryptography/
+/deprecated/
+/dns/
+/dotenv/
+/ecdsa/
+/email_validator/
+/fastapi/
+/h11/
+/httpcore/
+/httptools/
+/httpx/
+/idna/
+/jose/
+/limits/
+/multipart/
+/packaging/
+/passlib/
+/pyasn1/
+/pycparser/
+/pydantic/
+/pydantic_core/
+/pydantic_settings/
+/python_multipart/
+/requests/
+/rsa/
+/slowapi/
+/starlette/
+/typing_inspection/
+/urllib3/
+/uvicorn/
+/uvloop/
+/watchfiles/
+/websockets/
+/wrapt/
+/wrapt-stubs/
+/yaml/
+/zcatalyst_sdk/
+/bin/
+
+# Local configuration
+.env
+.catalystrc.anushka
+
+# IDE
+.vscode/
+.idea/
+# Additional Python package files
+six.py
+typing_extensions.py
+
+# Temporary files
+scratch/

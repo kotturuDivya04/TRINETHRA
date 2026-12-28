@@ -1,0 +1,7 @@
+services:
+  backend:
+    build: .
+    container_name: trinethra-backend
+    ports:
+      - "8000:8000"
+    restart: unless-stopped

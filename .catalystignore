@@ -1,0 +1,10 @@
+venv_test/
+*.pyc
+__pycache__/
+*.so
+*.dist-info/
+benchmark_results.json
+deployed_openapi.json
+test_5_results.json
+.git/
+.vscode/
